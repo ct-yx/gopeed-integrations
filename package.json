@@ -1,0 +1,13 @@
+{
+  "name": "gopeed-integrations",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A workspace for integrations built around Gopeed.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.js",
+    "start:gopeed": "node packages/gopeed-mcp/src/index.js"
+  }
+}
